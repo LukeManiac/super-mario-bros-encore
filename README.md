@@ -24,17 +24,18 @@ The pack includes:
 
 Author: **LukeManiac**
 
-This mappack is perfectly compatible with the [Mari0 AE Legendary Edition](https://github.com/LukeManiac/mari0-ae-legendary-edition-mod/releases/latest) mod.
+**For the best experience, play this mappack with [Mari0 AE Legendary Edition](https://github.com/LukeManiac/mari0-ae-legendary-edition-mod/releases/latest).**  
+Legendary Edition unlocks the full feature set (overridden sounds, disabled transitions and other pack-specific settings) and brings a whole new custom HUD. It is the recommended way to run Super Mario Bros. Encore. The pack remains fully compatible with standard Mari0 AE v13.2+.
 
 ---
 
 ## Requirements
 
-- [Mari0: Alesan99's Entities](https://github.com/alesan99/mari0_ae) **v13.2 or above**
-- Or, preferably, [Mari0 AE Legendary Edition](https://github.com/LukeManiac/mari0-ae-legendary-edition-mod/releases/latest)
+- **Recommended:** [Mari0 AE Legendary Edition](https://github.com/LukeManiac/mari0-ae-legendary-edition-mod/releases/latest)
+- Alternatively: [Mari0: Alesan99's Entities](https://github.com/alesan99/mari0_ae) **v13.2 or above**
 - LÖVE 11.x (the version that matches your Mari0 AE build)
 
-This mappack only works on Mari0 AE v13.2 or newer. Older versions will not load it correctly.
+This mappack only works on Mari0 AE v13.2 or newer. Older versions will not load it correctly. Legendary Edition is strongly preferred for the complete experience.
 
 ---
 
@@ -61,7 +62,7 @@ On Android the path is usually inside the game’s data folder under `mappacks`.
 
 If you have the [GitHub CLI](https://cli.github.com/) installed, you can download the mappack straight into your Mari0 AE mappacks folder.
 
-Note: Installing this mappack while using the Mari0 AE Legendary Edition mod is no different. The mod uses the same directory structure as regular Mari0 AE.
+Note: Installing this mappack with Mari0 AE Legendary Edition is the recommended setup and uses the same directory structure as regular Mari0 AE.
 
 1. Open a terminal.
 2. Change into your mappacks directory, then run the clone command.
@@ -191,10 +192,10 @@ Major thanks go to:
 - The game uses Super Mario Maker physics along with fast falling.
 - Lives start at 5.
 - Real-time mode, continued subzone music and no coin limit are enabled.
-- Overridden sounds and disabled transitions are settings only recognised by the [Mari0 AE Legendary Edition](https://github.com/LukeManiac/mari0-ae-legendary-edition-mod/releases/latest) mod.
+- Overridden sounds, disabled transitions and the custom HUD are only available with the [Mari0 AE Legendary Edition](https://github.com/LukeManiac/mari0-ae-legendary-edition-mod/releases/latest) mod. For the best experience, use Legendary Edition.
 - Multiplayer support is maximised, including a full world map and per-player animations for jumps, flag clears, unducking, and more.
 
-If something fails to load, make sure you are on Mari0 AE v13.2 or above (or Legendary Edition) and that no files were lost during extraction.
+If something fails to load, make sure you are on Mari0 AE v13.2 or above (preferably Legendary Edition) and that no files were lost during extraction.
 
 ---
 
