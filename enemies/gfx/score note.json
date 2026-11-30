@@ -41,25 +41,12 @@
 		"2000 points":6,
 		"4000 points":7,
 		"8000 points":8,
-		"oneup points":9
+		"10000 points":9
 	},
 
-	"justthescorenote":false,
 	"donotautovisible":false,
 	"outlined":false,
 	"customtimer":[
-		[0,["if","points","~=","oneup","or","justthescorenote","==",true],["add","currentcustomtimerstage"],8],
-			[0,["set","sticktoplayer"],["property","playernumber"]],
-			[0,["set","customtimertimer"],0],
-
-			[0,["set","playsound"],["property","spawnenemy"]],
-			[0,["set","customtimertimer"],0],
-			[0,"playsound","1up mushroom"],
-
-			[0,["set","sticktoplayer"]],
-			[0,["set","x"],["property","startx"]],
-			[0,["set","y"],["property","starty"]],
-
 		[0,["set","playsound"],["property","triggeranimation"]],
 
 		[0,["tostring","points"]],
@@ -115,7 +102,6 @@
 	"spawnpassedparametersbeforespawn":true,
 	"spawnsetparameters":[
 		["deletenow",true],
-		["noscorenote",true],
 		["graphiccolor",[0,0,0,0]]
 	],
 	"spawnsetparametersbeforespawn":true

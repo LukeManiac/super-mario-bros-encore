@@ -1,0 +1,93 @@
+{
+	"replacedefault": true,
+	"groups": {"coinstuff": {"anchor": "center", "padding": [4, 4], "shape": "glass"}, "lives": {"padding": [4, 4], "shape": "glass"}, "status": {"anchor": "right", "padding": [4, 4], "shape": "glass"}},
+	"elements": [
+		{
+			"name": "player1",
+			"value": "<var=objects[player][1][character]>",
+			"valueoffset": ["concat", {"text": "*<var=mariolives[1]>"}, "end"],
+			"position": [16, 12],
+			"group": "lives",
+			"color": "<var=mariocolors[1][1]>"
+		},
+		{
+			"name": "player2",
+			"value": "<var=objects[player][2][character]>",
+			"valueoffset": ["concat", {"text": "*<var=mariolives[2]>"}, "end"],
+			"position": [16, 24],
+			"group": "lives",
+			"color": "<var=mariocolors[2][1]>"
+		},
+		{
+			"name": "player3",
+			"value": "<var=objects[player][3][character]>",
+			"valueoffset": ["concat", {"text": "*<var=mariolives[3]>"}, "end"],
+			"position": [16, 36],
+			"group": "lives",
+			"color": "<var=mariocolors[3][1]>"
+		},
+		{
+			"name": "player4",
+			"value": "<var=objects[player][4][character]>",
+			"valueoffset": ["concat", {"text": "*<var=mariolives[4]>"}, "end"],
+			"position": [16, 48],
+			"group": "lives",
+			"color": "<var=mariocolors[4][1]>"
+		},
+		{
+			"name": "coins",
+			"value": "coinanimation",
+			"valueoffset": ["concat", {"text": "*<var=mariocoincount>"}, "end"],
+			"localasset": true,
+			"position": [200, 16],
+			"group": "coinstuff",
+			"align": "center",
+			"tags": {"<var=mariocoincount>": {"mindigits": 2}}
+		},
+		{
+			"name": "red coins",
+			"value": "collectableui",
+			"valueoffset": ["concat", {"text": "*<var=collectablescount[1]>"}, "end"],
+			"localasset": true,
+			"position": [200, 24],
+			"group": "coinstuff",
+			"mindigits": 2,
+			"align": "center",
+			"if": [["<var=collectablescount[1]>", "greaterequal", 1]]
+		},
+		{
+			"name": "world-course",
+			"value": "world <var=marioworld>-<var=mariolevel>",
+			"position": [384, 36],
+			"group": "status",
+			"align": "right",
+			"if": ["(", ["<var=marioworld>", "less", 17], "and", ["<var=marioworld>", "notequal", 1], ")", "or", "(", ["<var=marioworld>", "less", 17], "and", ["<var=mariolevel>", "notequal", 1], ")", "or", "(", ["<var=marioworld>", "less", 17], "and", ["<var=mariosublevel>", "greaterequal", 3], ")"]
+		},
+		{
+			"name": "world map",
+			"value": "world <var=mariolevel> map",
+			"position": [384, 36],
+			"group": "status",
+			"align": "right",
+			"if": [["<var=marioworld>", "greaterequal", 17]]
+		},
+		{
+			"name": "score",
+			"value": "<var=marioscore>",
+			"position": [384, 12],
+			"group": "status",
+			"mindigits": 9,
+			"align": "right"
+		},
+		{
+			"name": "time",
+			"value": "clock",
+			"valueoffset": ["concat", {"text": "<var=mariotime>"}, "end"],
+			"localasset": true,
+			"position": [384, 24],
+			"group": "status",
+			"align": "right",
+			"tags": {"<var=mariotime>": {"default": 0, "mindigits": 3}}
+		}
+	]
+}

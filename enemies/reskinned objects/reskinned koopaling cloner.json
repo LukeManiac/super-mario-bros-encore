@@ -2,7 +2,7 @@
     "quadcount":1,
     "nospritesets":true,
     "regiontriggerexclude":true,
-    "description":"place above koopaling - koopaling cloner, gives the koopaling a custom graphic and death animation",
+    "description":"place above koopaling - koopaling cloner, gives koopalings a custom graphic and death animation",
 
     "graphiccolor":[0,0,0,0],
 

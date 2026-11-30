@@ -1,5 +1,5 @@
 {
-    "actions": [ [ "setautoscrolling", "0", "0" ], [ "pancameratox", "23", "0.314" ], [ "repeat" ] ],
+    "actions": [ [ "setautoscrolling", "5", "0" ], [ "repeat" ] ],
     "conditions": [  ],
     "triggers": [ [ "animationtrigger", "boss autoscroll" ] ]
 }

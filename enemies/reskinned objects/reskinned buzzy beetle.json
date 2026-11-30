@@ -6,9 +6,9 @@ base=reskinned koopa troopa
     "smallanimationstart":3,
     "smallquad":3,
     "wigglequad":7,
-    "smalloffsety":-6,
+    "smalloffsety":-8,
     "quadcenterX":9,
-    "quadcenterY":10,
+    "quadcenterY":8,
     "deathproperties":{
         "animationtype":"frames",
         "animationframes":4,

@@ -1,0 +1,13 @@
+{
+    "coinanimation":{
+        "quadanchor":"center",
+        "quadsize":[8,8],
+        "quads":[
+            [0,0],
+            [8,0],
+            [16,0],
+            [24,0]
+        ],
+        "quadtime":0.1428571429
+    }
+}

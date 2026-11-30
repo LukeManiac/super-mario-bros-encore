@@ -87,13 +87,6 @@
         [0,["set","sticktoplayer"],["property","playernumber"]],
         [0,["set","customtimertimer"],0],
 
-        [0,["set","spawnsetparameters"],[
-            ["points","oneup"],
-            ["spawnoffsety",0],
-            ["justthescorenote",true]
-        ]],
-        [0,["if","name","==","1up mushroom","and","noscorenote","~=",true],"playsound","score note"],
-
         [0,["set","makesmariogrow"],["property","targetsize"]],
         [0,["set","givesalife"],["property","extralifeitem"]],
         [0,["set","makesmariostar"],["property","starify"]],

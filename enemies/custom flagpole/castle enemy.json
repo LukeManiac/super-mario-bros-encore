@@ -3,6 +3,7 @@
     "drawback":true,
     "spawnonload":true,
     "spawnoffsety":-1,
+	"description":"place on flag block - castle enemy, right-click to set environment and size",
 
     "width":0,
     "height":0,

@@ -21,7 +21,7 @@
     "spawnpassedparametersbeforespawn":true,
     "spawnsetparametersbeforespawn":true,
 
-    "heighttable":["oneup",8000,4000,2000,1000,800,400,200,100],
+    "heighttable":[10000,8000,4000,2000,1000,800,400,200,100],
     "gottheflag":false,
     "notatcastletimer":0,
     "v":{
@@ -118,11 +118,6 @@
                     [0,["set","gottheflag"],true],
 
         [0,["if","gottheflag","~=",true],["set","currentcustomtimerstage"],["property","loopline"]],
-
-        [0,["set","playsoundstore"],["property","playsound"]],
-        [0,["set","playsound"]],
-        [0,["if","heighty","==",1],"playsound","oneup"],
-        [0,["set","playsound"],["property","playsoundstore"]],
 
         [0,["set","spawnpassedparameters"],["table","index","value"]],
         [0,["set","customtimertimer"],0],

@@ -1,0 +1,5 @@
+{
+    "actions": [ [ "addpoints", "10000" ] ],
+    "conditions": [  ],
+    "triggers": [ [ "animationtrigger", "10000 points" ] ]
+}

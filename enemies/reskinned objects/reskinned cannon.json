@@ -14,6 +14,7 @@
     "walkonwithshoe":true,
     "trackable":true,
     "graphiccolor":[0,0,0,0],
+    "showicononeditor":true,
 
     "width":1,
     "height":1,

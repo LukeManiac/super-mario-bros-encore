@@ -2,7 +2,7 @@
     "quadcount":1,
     "nospritesets":true,
     "regiontriggerexclude":true,
-    "description":"place above donut - large donut cloner",
+    "description":"place above donut - large donut cloner, right-click to set width",
 
     "graphiccolor":[0,0,0,0],
 
