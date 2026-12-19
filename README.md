@@ -8,12 +8,11 @@ A new journey for the heroes. Well, what awaits them?
 
 ## Overview
 
-Super Mario Bros. Encore is a full campaign mappack for Mari0 AE by LukeManiac. It takes the classic Super Mario Bros. structure and builds a longer journey across themed worlds, with custom music, new systems and maximised multiplayer support, including a full world map.
+Super Mario Bros. Encore is a full campaign mappack for Mari0 AE by LukeManiac. It takes the classic Super Mario Bros. structure and builds a longer journey across themed worlds, with custom music, new systems and maximised multiplayer support.
 
 The pack includes:
 
 - Multiple themed worlds with their own music
-- Full world map
 - Checkpoint system
 - Dialog / NPC system
 - Custom flagpole behaviour
@@ -156,7 +155,6 @@ Worlds 9–16 continue the adventure with new themes (Autumn, Garden, Space, Pip
 
 The mappack includes a large number of custom entities and animation-driven systems:
 
-- **Full world map** – navigate between courses with multiplayer support
 - **Checkpoint system** – save progress mid-course with visual feedback
 - **Dialog system** – talk to NPCs (Talking Flower, Boo, and others)
 - **Custom flagpole** – alternative course-clear behaviour
@@ -193,7 +191,7 @@ Major thanks go to:
 - Lives start at 5.
 - Real-time mode, continued subzone music and no coin limit are enabled.
 - Overridden sounds, disabled transitions and the custom HUD are only available with the [Mari0 AE Legendary Edition](https://github.com/LukeManiac/mari0-ae-legendary-edition-mod/releases/latest) mod. For the best experience, use Legendary Edition.
-- Multiplayer support is maximised, including a full world map and per-player animations for jumps, flag clears, unducking, and more.
+- Multiplayer support is maximised, including per-player animations for jumps, flag clears, unducking, and more.
 
 If something fails to load, make sure you are on Mari0 AE v13.2 or above (preferably Legendary Edition) and that no files were lost during extraction.
 
