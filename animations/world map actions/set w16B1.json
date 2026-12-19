@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "setnumber", "world number", "=", "16" ], [ "setnumber", "course number", "=", "1" ] ],
-    "conditions": [ [ "worldequals", "16" ], [ "levelequals", "1" ] ],
-    "triggers": [ [ "mapload" ] ]
-}

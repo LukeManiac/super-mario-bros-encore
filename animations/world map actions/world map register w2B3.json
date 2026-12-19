@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "setnumber", "w23complete", "=", "1" ] ],
-    "conditions": [ [ "worldequals", "2" ], [ "levelequals", "3" ] ],
-    "triggers": [ [ "animationtrigger", "world map register" ] ]
-}

@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "setnumber", "w161complete", "=", "1" ] ],
-    "conditions": [ [ "worldequals", "16" ], [ "levelequals", "1" ] ],
-    "triggers": [ [ "animationtrigger", "world map register" ] ]
-}

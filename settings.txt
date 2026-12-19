@@ -7,5 +7,3 @@ camera=2
 realtime=t
 continuesublevelmusic=t
 nocoinlimit=t
-disabletransition=t
-overridesounds=t

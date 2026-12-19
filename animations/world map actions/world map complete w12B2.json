@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "disableanimation" ], [ "animationoutput", "w122complete", "on" ], [ "enableanimation" ] ],
-    "conditions": [ ],
-    "triggers": [ [ "whennumber", "w122complete", "=", "1" ] ]
-}

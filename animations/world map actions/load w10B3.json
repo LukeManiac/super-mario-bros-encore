@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "loadlevel", "10", "3", "0", "1" ] ],
-    "conditions": [  ],
-    "triggers": [ [ "animationtrigger", "load w103" ] ]
-}

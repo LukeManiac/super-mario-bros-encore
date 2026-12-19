@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "loadlevelinstant", "17", "4", "0", "1" ], [ "triggeranimation", "cpreset" ] ],
-    "conditions": [ [ "ifnumber", "world number", "=", "4" ] ],
-    "triggers": [ [ "animationtrigger", "world map load" ] ]
-}

@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "transformenemy", "p3mapselect" ] ],
-    "conditions": [  ],
-    "triggers": [ [ "buttonpressed", "jump", "player 3" ] ]
-}

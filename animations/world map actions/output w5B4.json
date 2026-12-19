@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "animationoutput", "worldmapspawn 54", "on" ] ],
-    "conditions": [ [ "ifnumber", "course number", "=", "4" ] ],
-    "triggers": [ [ "whennumber", "world number", "=", "5" ] ]
-}

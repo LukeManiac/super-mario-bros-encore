@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "setnumber", "w12complete", "=", "1" ] ],
-    "conditions": [ [ "worldequals", "1" ], [ "levelequals", "2" ] ],
-    "triggers": [ [ "animationtrigger", "world map register" ] ]
-}

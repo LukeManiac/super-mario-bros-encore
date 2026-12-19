@@ -1,0 +1,5 @@
+{
+    "actions": [ [ "setnumber", "sthemeralds", "=", "0" ], [ "setnumber", "sthsuper", "=", "0" ], [ "repeat" ] ],
+    "conditions": [  ],
+    "triggers": [ [ "mapload" ] ]
+}

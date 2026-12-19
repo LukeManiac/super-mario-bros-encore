@@ -1,5 +1,0 @@
-{
-    "actions": [ [ "transformenemy", "p1mapdown" ] ],
-    "conditions": [  ],
-    "triggers": [ [ "buttonpressed", "down", "player 1" ] ]
-}

@@ -13,7 +13,6 @@
 	"horizontalsplitscreenviewports":true,
 	"infinitefireballs":true,
 	"smwwaterphysics":true,
-	"skipintro":true,
 	"consistentvinespeed":true,
 	"invinciblesnake":true,
 	"multiplejumping":true,
@@ -23,5 +22,6 @@
 	"noairspeedcap":true,
 	"inertiaphysics":true,
 	"mariomakerblockphysics":true,
+	"mariomakerplayerphysics":true,
 	"camerasmoothing":true
 }

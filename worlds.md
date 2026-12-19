@@ -46,7 +46,7 @@
 - Final Stage: Castle
 - Boss: Boom Boom
 
-### World 11 — Space
+### World 11 — Jungle
 - Final Stage: Castle
 - Boss: Wendy
 
