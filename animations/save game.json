@@ -1,0 +1,5 @@
+{
+    "actions": [ [ "autosave", false ] ],
+    "conditions": [ [ "ifnumber", "cansave", "=", "1" ] ],
+    "triggers": [ [ "animationtrigger", "save game" ] ]
+}

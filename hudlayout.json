@@ -1,103 +1,119 @@
 {
-	"replacedefault": true,
-	"groups": {"items": {"animated": false, "padding": [4, 4], "shape": "glass"}, "lives": {"animated": false, "padding": [4, 4], "shape": "glass"}, "status": {"animated": false, "padding": [4, 4], "shape": "glass"}},
-	"elements": [
+	"replacedefault":true,
+	"groups":{
+		"items":{
+			"animated":false,
+			"padding":[4,4],
+			"shape":"glass"
+		},
+		"lives":{
+			"animated":false,
+			"padding":[4,4],
+			"shape":"glass"
+		},
+		"status":{
+			"animated":false,
+			"padding":[4,4],
+			"shape":"glass"
+		}
+	},
+	"elements":[
 		{
-			"name": "player1",
-			"value": "<var=objects[player][1][character]>",
-			"valueoffset": ["concat", {"text": "*<var=mariolives[1]>"}, "end"],
-			"position": [16, 12],
-			"group": "lives",
-			"color": "<var=mariocolors[1][1]>",
-			"if": ["(", ["<var=marioworld>", "notequal", 1], "or", ["<var=mariolevel>", "notequal", 1], "or", ["<var=mariosublevel>", "greaterequal", 3], ")"]
+			"name":"player1",
+			"value":"<var=objects[player][1][character]>",
+			"valueoffset":["concat",{"text":"*<var=mariolives[1]>"},"end"],
+			"position":[16,12],
+			"group":"lives",
+			"color":"<var=mariocolors[1][1]>",
+			"if":["(",["<var=marioworld>","notequal",1],"or",["<var=mariolevel>","notequal",1],"or",["<var=mariosublevel>","greaterequal",3],")"]
 		},
 		{
-			"name": "player2",
-			"value": "<var=objects[player][2][character]>",
-			"valueoffset": ["concat", {"text": "*<var=mariolives[2]>"}, "end"],
-			"position": [16, 24],
-			"group": "lives",
-			"color": "<var=mariocolors[2][1]>",
-			"if": ["(", ["<var=marioworld>", "notequal", 1], "or", ["<var=mariolevel>", "notequal", 1], "or", ["<var=mariosublevel>", "greaterequal", 3], ")"]
+			"name":"player2",
+			"value":"<var=objects[player][2][character]>",
+			"valueoffset":["concat",{"text":"*<var=mariolives[2]>"},"end"],
+			"position":[16,24],
+			"group":"lives",
+			"color":"<var=mariocolors[2][1]>",
+			"if":["(",["<var=marioworld>","notequal",1],"or",["<var=mariolevel>","notequal",1],"or",["<var=mariosublevel>","greaterequal",3],")"]
 		},
 		{
-			"name": "player3",
-			"value": "<var=objects[player][3][character]>",
-			"valueoffset": ["concat", {"text": "*<var=mariolives[3]>"}, "end"],
-			"position": [16, 36],
-			"group": "lives",
-			"color": "<var=mariocolors[3][1]>",
-			"if": ["(", ["<var=marioworld>", "notequal", 1], "or", ["<var=mariolevel>", "notequal", 1], "or", ["<var=mariosublevel>", "greaterequal", 3], ")"]
+			"name":"player3",
+			"value":"<var=objects[player][3][character]>",
+			"valueoffset":["concat",{"text":"*<var=mariolives[3]>"},"end"],
+			"position":[16,36],
+			"group":"lives",
+			"color":"<var=mariocolors[3][1]>",
+			"if":["(",["<var=marioworld>","notequal",1],"or",["<var=mariolevel>","notequal",1],"or",["<var=mariosublevel>","greaterequal",3],")"]
 		},
 		{
-			"name": "player4",
-			"value": "<var=objects[player][4][character]>",
-			"valueoffset": ["concat", {"text": "*<var=mariolives[4]>"}, "end"],
-			"position": [16, 48],
-			"group": "lives",
-			"color": "<var=mariocolors[4][1]>",
-			"if": ["(", ["<var=marioworld>", "notequal", 1], "or", ["<var=mariolevel>", "notequal", 1], "or", ["<var=mariosublevel>", "greaterequal", 3], ")"]
+			"name":"player4",
+			"value":"<var=objects[player][4][character]>",
+			"valueoffset":["concat",{"text":"*<var=mariolives[4]>"},"end"],
+			"position":[16,48],
+			"group":"lives",
+			"color":"<var=mariocolors[4][1]>",
+			"if":["(",["<var=marioworld>","notequal",1],"or",["<var=mariolevel>","notequal",1],"or",["<var=mariosublevel>","greaterequal",3],")"]
 		},
 		{
-			"name": "coins",
-			"value": "coinanimation",
-			"valueoffset": ["concat", {"text": "*<var=mariocoincount>"}, "end"],
-			"localasset": true,
-			"position": [200, 16],
-			"group": "items",
-			"align": "center",
-			"if": ["(", ["<var=marioworld>", "notequal", 1], "or", ["<var=mariolevel>", "notequal", 1], "or", ["<var=mariosublevel>", "greaterequal", 3], ")"],
-			"tags": {"<var=mariocoincount>": {"mindigits": 2}}
+			"name":"coins",
+			"value":"coinanimation",
+			"valueoffset":["concat",{"text":"*<var=mariocoincount>"},"end"],
+			"localasset":true,
+			"position":[200,16],
+			"group":"items",
+			"align":"center",
+			"if":["(",["<var=marioworld>","notequal",1],"or",["<var=mariolevel>","notequal",1],"or",["<var=mariosublevel>","greaterequal",3],")"],
+			"tags":{"<var=mariocoincount>":{"mindigits":2}}
 		},
 		{
-			"name": "red coins",
-			"value": "collectableui",
-			"valueoffset": ["concat", {"text": "*<var=collectablescount[1]>"}, "end"],
-			"localasset": true,
-			"position": [200, 24],
-			"group": "items",
-			"align": "center",
-			"if": ["(", ["<var=collectablescount[1]>", "less", 32], "and", ["<var=collectablescount[1]>", "greater", 0], "and", ["<var=marioworld>", "notequal", 1], ")", "or", "(", ["<var=collectablescount[1]>", "less", 32], "and", ["<var=collectablescount[1]>", "greater", 0], "and", ["<var=mariolevel>", "notequal", 1], ")", "or", "(", ["<var=collectablescount[1]>", "less", 32], "and", ["<var=collectablescount[1]>", "greater", 0], "and", ["<var=mariosublevel>", "greaterequal", 3], ")"],
-			"tags": {"<var=collectablescount[1]>": {"mindigits": 2}}
+			"name":"red coins",
+			"value":"collectableui",
+			"valueoffset":["concat",{"text":"*<var=collectablescount[1]>"},"end"],
+			"localasset":true,
+			"position":[200,24],
+			"group":"items",
+			"align":"center",
+			"if":["(",["<var=collectablescount[1]>","less",32],"and",["<var=collectablescount[1]>","greater",0],"and",["<var=marioworld>","notequal",1],")","or","(",["<var=collectablescount[1]>","less",32],"and",["<var=collectablescount[1]>","greater",0],"and",["<var=mariolevel>","notequal",1],")","or","(",["<var=collectablescount[1]>","less",32],"and",["<var=collectablescount[1]>","greater",0],"and",["<var=mariosublevel>","greaterequal",3],")"],
+			"tags":{"<var=collectablescount[1]>":{"mindigits":2}}
 		},
 		{
-			"name": "red coins (all collected)",
-			"value": "collectableui",
-			"valueoffset": ["concat", {"text": "*<var=collectablescount[1]>"}, "end"],
-			"localasset": true,
-			"position": [200, 24],
-			"group": "items",
-			"align": "center",
-			"if": ["(", ["<var=collectablescount[1]>", "greaterequal", 32], "and", ["<var=marioworld>", "notequal", 1], ")", "or", "(", ["<var=collectablescount[1]>", "greaterequal", 32], "and", ["<var=mariolevel>", "notequal", 1], ")", "or", "(", ["<var=collectablescount[1]>", "greaterequal", 32], "and", ["<var=mariosublevel>", "greaterequal", 3], ")"],
-			"tags": {"<var=collectablescount[1]>": {"mindigits": 2}}
+			"name":"red coins (all collected)",
+			"value":"collectableui",
+			"valueoffset":["concat",{"text":"*<var=collectablescount[1]>"},"end"],
+			"localasset":true,
+			"position":[200,24],
+			"group":"items",
+			"align":"center",
+			"if":["(",["<var=collectablescount[1]>","greaterequal",32],"and",["<var=marioworld>","notequal",1],")","or","(",["<var=collectablescount[1]>","greaterequal",32],"and",["<var=mariolevel>","notequal",1],")","or","(",["<var=collectablescount[1]>","greaterequal",32],"and",["<var=mariosublevel>","greaterequal",3],")"],
+			"tags":{"<var=collectablescount[1]>":{"mindigits":2}}
 		},
 		{
-			"name": "world-course",
-			"value": "world <var=marioworld>-<var=mariolevel>",
-			"position": [384, 12],
-			"group": "status",
-			"align": "right",
-			"if": [["<var=marioworld>", "notequal", 1], "or", ["<var=mariolevel>", "notequal", 1], "or", ["<var=mariosublevel>", "greaterequal", 3]]
+			"name":"world-course",
+			"value":"world <var=marioworld>-<var=mariolevel>",
+			"position":[384,12],
+			"group":"status",
+			"align":"right",
+			"if":[["<var=marioworld>","notequal",1],"or",["<var=mariolevel>","notequal",1],"or",["<var=mariosublevel>","greaterequal",3]]
 		},
 		{
-			"name": "score",
-			"value": "<var=marioscore>",
-			"position": [384, 24],
-			"group": "status",
-			"mindigits": 10,
-			"align": "right",
-			"if": [["<var=marioworld>", "notequal", 1], "or", ["<var=mariolevel>", "notequal", 1], "or", ["<var=mariosublevel>", "greaterequal", 3]]
+			"name":"score",
+			"value":"<var=marioscore>",
+			"position":[384,24],
+			"group":"status",
+			"mindigits":10,
+			"align":"right",
+			"if":[["<var=marioworld>","notequal",1],"or",["<var=mariolevel>","notequal",1],"or",["<var=mariosublevel>","greaterequal",3]]
 		},
 		{
-			"name": "time",
-			"value": "clock",
-			"valueoffset": ["concat", {"text": "<var=mariotime>"}, "end"],
-			"localasset": true,
-			"position": [384, 36],
-			"group": "status",
-			"align": "right",
-			"if": [["<var=marioworld>", "notequal", 1], "or", ["<var=mariolevel>", "notequal", 1], "or", ["<var=mariosublevel>", "greaterequal", 3]],
-			"tags": {"<var=mariotime>": {"mindigits": 3}}
+			"name":"time",
+			"value":"clock",
+			"valueoffset":["concat",{"text":"<var=mariotime>"},"end"],
+			"localasset":true,
+			"position":[384,36],
+			"group":"status",
+			"align":"right",
+			"if":[["<var=marioworld>","notequal",1],"or",["<var=mariolevel>","notequal",1],"or",["<var=mariosublevel>","greaterequal",3]],
+			"tags":{"<var=mariotime>":{"mindigits":3}}
 		}
 	]
 }

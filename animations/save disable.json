@@ -1,0 +1,5 @@
+{
+    "actions": [ [ "setnumber", "cansave", "=", "0" ] ],
+    "conditions": [  ],
+    "triggers": [ [ "animationtrigger", "save disable" ] ]
+}

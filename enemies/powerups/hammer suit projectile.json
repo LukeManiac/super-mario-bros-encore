@@ -23,7 +23,15 @@ base=reskinned hammer
 	"minspeedy":-15,
 	"v":{
 		"shot":true,
-		"dead":true
+		"dead":true,
+		"mask":[true,
+                true,true,true,true,true,
+                true,true,true,true,true,
+                true,true,true,true,true,
+                true,true,true,true,true,
+                true,true,true,true,true,
+                true,true,true,true,true,
+                true,true]
 	},
 	"combo":1,
 	"combopointstable":[100,200,400,800,1000,2000,4000,8000,10000],
@@ -50,14 +58,12 @@ base=reskinned hammer
 		[0,"setframe","playernumber"],
 		[0,["set","playernumber"],["property","quad"]],
 
-		[0,["set","quadgroup"],["property","combopointstable"]],
-		[0,"setframe",["property","combo"]],
-		[0,["set","points"],["property","quad"]],
-
 		[0,["set","quadgroup"],["property","outtable"]],
 		[0,"setframe",["property","outi"]],
 
-		[0,["if","quad","notexists",""],["add","currentcustomtimerstage"],20],
+		[0,["if","quad","notexists",""],["add","currentcustomtimerstage"],30],
+			[0,["set","loopline2"],["property","currentcustomtimerstage"]],
+
 			[0,["add","outi"],1],
 			[0,["set","quadgroup"],["property","quad"]],
 			[0,"setframe",2],
@@ -86,6 +92,20 @@ base=reskinned hammer
 
 				[0,["set","delay"],["property","customtimertimer"]],
 				[0,"playsound","score note spawner"],
+
+			[0,["min","combo"],9],
+
+			[0,["set","quadgroup"],["property","combopointstable"]],
+			[0,"setframe",["property","combo"]],
+			[0,["set","points"],["property","quad"]],
+
+			[0,["set","nextindex"],["property","outi"]],
+			[0,["add","nextindex"],1],
+
+			[0,["set","quadgroup"],["property","outtable"]],
+			[0,"setframe",["property","nextindex"]],
+
+			[0,["if","quad","exists",""],["set","currentcustomtimerstage"],["property","loopline2"]],
 
 		[0,["set","quadgroup"],["property","qgs"]],
 		[0,["set","quad"],["property","qs"]],
