@@ -186,14 +186,14 @@
 		[0,["set","transformenemyanimationondeath"],["property","npctalk"]],
 		[0,["concat","transformenemyanimationondeath"],["property","pnumstring"]],
 
-		[0,["if","talkingnow","~=",true,"or","v","~=",["property","v_talkon"]],["add","currentcustomtimerstage"],11],
+		[0,["if","talkingnow","~=",true,"or","v","~=",["property","v_talkon"]],["add","currentcustomtimerstage"],10],
 			[0,["if","talked","==",1],["set","npcid"],["property","npcido"]],
 			[0,["if","talked","==",2],["set","npcid"],["property","npcido2"]],
 			[0,["if","talked","==",1,"and","npcido2","~=",""],["add","talked"],1],
 			[0,["if","talked","==",0,"and","npcido","~=",""],["add","talked"],1],
 			[0,"playsound","dialog spawner"],
 
-			[0,["if","talkframes","<=",0],["add","currentcustomtimerstage"],5],
+			[0,["if","talkframes","<=",0],["add","currentcustomtimerstage"],4],
 				[0,["if","framedurationtalk","exists",""],["set","frameduration"],["property","framedurationtalk"]],
 				[0,["add","frameoffset"],["property","talkframeoffset"]],
 				[0,["set","frameframemax"],["property","talkframes"]],
@@ -208,10 +208,41 @@
 
 		[0,["if","hasnearframes","==",true],["add","frameoffset"],["property","nearframeoffset"]],
 
-		[0,["if","talkingnow","~=",true],["add","currentcustomtimerstage"],4],
+		[0,["if","talkingnow","~=",true],["add","currentcustomtimerstage"],27],
 			[0,["set","playerobj"],["property","carryparent"]],
 			[0,["set","spawnpassedparameters"],["playerobj"]],
 			[0,"playsound","unduck child"],
+
+			[0,["set","objs"],["property","obj"]],
+			[0,["set","vs"],["property","v"]],
+
+			[0,["set","quadgroup"],["property","playerobj"]],
+			[0,"setframe","x"],
+			[0,["set","centerx1"],["property","quad"]],
+			[0,"setframe","width"],
+			[0,["divide","quad"],2],
+			[0,["add","centerx1"],["property","quad"]],
+
+			[0,["set","quadgroup"],["property","poshelper"]],
+			[0,"setframe","x"],
+			[0,["set","centerx2"],["property","quad"]],
+			[0,"setframe","width"],
+			[0,["divide","quad"],2],
+			[0,["add","centerx2"],["property","quad"]],
+
+			[0,["set","centerxdiff"],["property","centerx2"]],
+			[0,["subtract","centerxdiff"],["property","centerx1"]],
+
+			[0,["set","obj"],["property","playerobj"]],
+			[0,["set","v"]],
+
+			[0,["if","centerxdiff",">",0],["set","v"],{"animationdirection":"right"}],
+			[0,["if","centerxdiff","<",0],["set","v"],{"animationdirection":"left"}],
+			[0,["if","v","exists",""],"spawnenemy"],
+
+			[0,["set","obj"],["property","objs"]],
+			[0,["set","v"],["property","vs"]],
+
 			[0,["set","playerobj"]],
 
 		[0,["set","playsound"],["property","triggeranimation"]],
