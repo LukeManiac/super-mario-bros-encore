@@ -1,8 +1,8 @@
 {
     "hidden":true,
-
     "quadcount":32,
     "drawback":true,
+	"updatewhensizechange":true,
 
     "width":0,
     "height":0,
@@ -19,6 +19,7 @@
 			true,true,true,true,true,
 			true,true,true,true,true,
 			true],
+
     "graphiccolor":[0,0,0,0],
     "sticktoplayeroffsety":-1.75,
 
