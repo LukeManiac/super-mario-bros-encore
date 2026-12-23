@@ -14,11 +14,12 @@
 
 	"introsoundstable":[
 		["bitcrushed",["bastion","bounce","drift","ember","fanfare","sanctum","shimmer","twinkle","velvet"]],
-		["chordium",["astral","boreas","hyperion","nymph","zephyrus"]],
+		["chordium",["astral","boreas","hyperion","nightfall","nymph","zephyrus"]],
 		["flex",["cipher","glint","halo","jubilee","kairos","kinetic","quartz","redemption","static","timber","vaporwave","vesper","voltage","yonder","zeal"]],
 		["tiktok",["amber","anvil","cloudburst","driftwood","firefly","flare","foundry","heartbeat","hearth","hollow","lattice","loam","quickstep","ramble","ridgeline","skitter","sparrow","switchback","thicket","undertow","wheatfield","whisper"]]
 	],
 
+	"durationfactor":2.5,
 	"minimumduration":5,
 	"timer":0,
 	"introsound":"introsnd_",
@@ -49,6 +50,11 @@
 		[0,["if","quad","notexists",""],["set","quad"],["property","minimumduration"]],
 		[0,["max","quad"],["property","minimumduration"]],
 		[0,["set","duration"],["property","quad"]],
+
+		[0,["divide","duration"],["property","durationfactor"]],
+		[0,["ceil","duration"]],
+		[0,["max","duration"],1],
+		[0,["multiply","duration"],["property","durationfactor"]],
 
 		[0,["set","loopline"],["property","currentcustomtimerstage"]],
 

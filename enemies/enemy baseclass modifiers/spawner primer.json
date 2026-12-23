@@ -1,10 +1,9 @@
 base=text drawing primer
 {
 	"description":"place above energy catcher, with an enemy spawner linked to it - spawner primer",
-	"varsets":[["spawnerclass","spawnerclass"],["spawnonscreen","spawnonscreen"],["customenemy","customenemy"],["animation","animation"],["spawnonlyonscreen","spawnonlyonscreen"],["xvel","xvel"],["yvel","yvel"]],
+	"varsets":[["spawnerclass","spawnerclass"],["spawnonscreen","spawnonscreen"],["customenemy","customenemy"],["spawnonlyonscreen","spawnonlyonscreen"],["xvel","xvel"],["yvel","yvel"]],
 
 	"customenemy":true,
-	"animation":false,
 	"spawnonlyonscreen":true,
 	"xvel":0,
 	"yvel":0,
@@ -14,10 +13,9 @@ base=text drawing primer
 		[0,["set","customtimertimer"],0],
 		[0,["if",["property","sarelease"],"notexists",""],["subtract","currentcustomtimerstage"],2],
 
-		[0,["if",["property","spawnerclass"],"notexists",""],["add","currentcustomtimerstage"],10],
-		[0,["if",["property","spawnonscreen"],"notexists",""],["add","currentcustomtimerstage"],9],
-		[0,["if",["property","customenemy"],"notexists",""],["add","currentcustomtimerstage"],8],
-		[0,["if",["property","animation"],"notexists",""],["add","currentcustomtimerstage"],7],
+		[0,["if",["property","spawnerclass"],"notexists",""],["add","currentcustomtimerstage"],9],
+		[0,["if",["property","spawnonscreen"],"notexists",""],["add","currentcustomtimerstage"],8],
+		[0,["if",["property","customenemy"],"notexists",""],["add","currentcustomtimerstage"],7],
 		[0,["if",["property","spawnonlyonscreen"],"notexists",""],["add","currentcustomtimerstage"],6],
 		[0,["if",["property","xvel"],"notexists",""],["add","currentcustomtimerstage"],5],
 		[0,["if",["property","yvel"],"notexists",""],["add","currentcustomtimerstage"],4],

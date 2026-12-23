@@ -270,6 +270,9 @@
 		[0,["set","teleportplayer"]],
 		[0,["set","customtimertimer"],0],
 
+		[0,["set","spawnpassedparameters"],["playerobj"]],
+		[0,"playsound","nojumpsound helper"],
+
 		[0,["set","playsound"],["property","triggeranimation"]],
 		[0,["concat","flagjump"],["property","playernumber"]],
 		[0,"playsound",["property","flagjump"]],
@@ -278,30 +281,6 @@
 		[0,"spawnenemy"],
 
 		[0,["set","customtimertimer"],0],
-
-		[0,"setframe","characterdata"],
-		[0,["set","quadgroup"],["property","quad"]],
-
-		[0,"setframe","nojumpsound"],
-		[0,["set","nojumpsound"],["property","quad"]],
-
-		[0,["set","quadgroup"],["property","playerobj"]],
-
-		[0,["if","nojumpsound","~=",true],["add","currentcustomtimerstage"],10],
-			[0,"setframe","size"],
-
-			[0,["set","jumpsound"],"jumpbig"],
-			[0,["if","quad","==",12],["set","jumpsound"],"jumpskinny"],
-			[0,["if","quad","==",-1],["set","jumpsound"],"jumptiny"],
-			[0,["if","quad","==",1],["set","jumpsound"],"jump"],
-
-			[0,["set","playsound"]],
-			[0,["set","spawnenemy"]],
-
-			[0,"playsound",["property","jumpsound"]],
-
-			[0,["set","playsound"],["property","triggeranimation"]],
-			[0,["set","spawnenemy"],["property","sarelease"]],
 
 		[0,["set","v"],["property","v_flagjump"]],
 		[0,"spawnenemy"],

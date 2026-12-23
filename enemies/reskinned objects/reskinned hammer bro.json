@@ -22,6 +22,12 @@ base=hammerbros
         "animationspeed":0.05,
         "rollanimation":false
     },
+    "customtrigger":[
+        [["if","x","==","x"],["set","grabframe"],["property","quadi"]],
+        [["if","x","==","x"],["add","grabframe"],["property","throwquadoffset"]],
+        [["if","x","==","x"],["set","inhaleframe"],["property","quadi"]],
+        [["if","x","==","x"],["add","inhaleframe"],["property","throwquadoffset"]]
+    ],
 
     "offsetY":3,
     "quadcenterX":9,

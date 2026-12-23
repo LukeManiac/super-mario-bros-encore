@@ -1,0 +1,48 @@
+{
+	"hidden":true,
+	"drawable":false,
+	"nospritesets":true,
+	"mask":[true],
+	"dontstopmario":true,
+	"resistseverything":true,
+	"regiontriggerexclude":true,
+	"width":0,
+	"height":0,
+	"nocollidestops":true,
+	"ignoreplatform":true,
+	"ignorelowgravity":true,
+	"ignorequicksand":true,
+	"blowable":false,
+	"dontenterclearpipes":true,
+	"gravity":0,
+	"jumpsound":"jumpbig",
+	"customtimer":[
+		[0,["if","playerobj","notexists",""],["add","currentcustomtimerstage"],17],
+			[0,["set","quadgroup"],["property","playerobj"]],
+			[0,"setframe","characterdata"],
+			[0,["set","quadgroup"],["property","quad"]],
+
+			[0,"setframe","spawnenemy"],
+			[0,["set","charcontroller"],["property","quad"]],
+
+			[0,"setframe","nojumpsound"],
+			[0,["set","nojumpsound"],["property","quad"]],
+
+			[0,["set","quadgroup"],["property","playerobj"]],
+
+			[0,["if","nojumpsound","~=",true],["add","currentcustomtimerstage"],8],
+				[0,"setframe","size"],
+				[0,["set","playsound"],["property","spawnenemy"]],
+
+				[0,["if","quad","==",12],["set","jumpsound"],"jumpskinny"],
+				[0,["if","quad","==",-1],["set","jumpsound"],"jumptiny"],
+				[0,["if","quad","==",1],["set","jumpsound"],"jump"],
+
+				[0,["if","charcontroller","==","k master controller"],"playsound","k jump sound"],
+				[0,["set","playsound"]],
+				[0,["if","charcontroller","~=","k master controller"],"playsound",["property","jumpsound"]],
+
+		[0,["set","instantdelete"],true]
+	],
+	"dontloopcustomtimer":true
+}
