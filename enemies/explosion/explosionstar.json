@@ -6,28 +6,15 @@
 	
 	"nodropshadow":true,
 
-	"quadcount":1,
-	"animationtype":"none",
+	"quadcount":16,
+	"animationtype":"frames",
+	"animationframes":16,
+	"animationstart":1,
+	"animationspeed":0.015625,
 	"nospritesets":true,
 	"regiontriggerexclude":true,
 
 	"customscale":1.2,
-	"customtimer":[
-		[0.075,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0.025,["subtract","customscale"],0.1],
-		[0,["subtract","customscale"],0.1]
-	],
-	"dontloopcustomtimer":true,
-
     "gravity":0,
 
 	"offsetX":2,

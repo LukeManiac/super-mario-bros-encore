@@ -1,13 +1,13 @@
 {
-	"quadcount":4,
+	"quadcount":16,
 	"nospritesets":true,
 	"dontmirror":true,
 	"description":"place on empty tile - spring, works almost like from hello mario engine",
 
 	"animationtype":"frames",
-	"animationframes":4,
+	"animationframes":16,
 	"animationstart":1,
-	"animationspeed":[0.05,0.05,0.05,0.05,99e99],
+	"animationspeed":[0.025,0.025,0.025,0.025,0.025,0.025,0.025,0.025,0.025,0.025,0.025,0.025,0.025,0.025,0.025,0.025,99e99],
 
 	"reflects":true,
 
@@ -83,7 +83,9 @@
 
 		[0,["set","ceilcollide"],["property","addoutput"]],
 		[0,["set","customtimertimer"],0],
-		[0,["set","animationtimerstage"],5],
+		[0,["set","animationtimerstage"],["property","quadcount"]],
+		[0,["add","animationtimerstage"],1],
+		[0,"setframe",["property","quadcount"]],
 
 		[0,["set","loopline"],["property","currentcustomtimerstage"]],
 

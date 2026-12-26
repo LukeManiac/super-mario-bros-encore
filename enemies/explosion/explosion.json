@@ -1,5 +1,5 @@
 {
-	"quadcount":3,
+	"quadcount":16,
 	"spawnsound":"boom",
 	"animationtriggeronspawn":"shake",
 	"meltsice":true,
@@ -15,8 +15,13 @@
 	"spawnchildren":["explosionstars"],
 	"spawnchildrenoffsety":-1,
 
-	"spawnsenemy":"poof",
+	"spawnsenemy":"explosionend",
 	"spawnenemydelays":[99e99],
+	"spawnpassedparameters":["kills","dontstopmario"],
+	"spawnpassedparametersbeforespawn":true,
+
+	"customtimer":[[0,"spawnenemy"]],
+	"dontloopcustomtimer":true,
 
 	"kills":true,
 	"killsenemies":true,
@@ -38,9 +43,9 @@
 	"noshotsound":true,
 	
 	"animationtype":"frames",
-	"animationframes":3,
+	"animationframes":16,
 	"animationstart":1,
-	"animationspeed":0.1,
+	"animationspeed":0.03125,
 
 	"width":3,
 	"height":3,
@@ -68,10 +73,5 @@
 	"quadcenterX":18,
 	"quadcenterY":18,
 
-    "lifetime":0.3,
-    "transforms":true,
-    "transformsinto":"explosionend",
-    "transformtrigger":"lifetime",
-	"transformpassedparameters":["kills","dontstopmario"],
-	"transformpassedparametersbeforespawn":true
+    "lifetime":0.5
 }
