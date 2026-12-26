@@ -24,7 +24,7 @@
 	"animationtype":"frames",
 	"animationframes":16,
 	"animationstart":1,
-	"animationspeed":0.01,
+	"animationspeed":0.03125,
 
 	"width":4.5,
 	"height":4.5,
@@ -50,5 +50,5 @@
 	"quadcenterX":8,
 	"quadcenterY":8,
 
-    "lifetime":0.16
+    "lifetime":0.5
 }
