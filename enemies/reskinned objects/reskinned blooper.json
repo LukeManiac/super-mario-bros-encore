@@ -10,5 +10,27 @@ base=squid
     "quadcenterY":12,
     "spawnchildren":["enemy death helper"],
     "spawnchildrenparent":true,
-    "offsetable":true
+    "offsetable":true,
+    "doesntunrotate":true,
+
+    "rotation":0,
+    "rotfactor":2.5,
+    "customtimer":[
+        [0,["set","targetrotation"],["property","speedx"]],
+        [0,["if","speedy","~=",0],["divide","targetrotation"],["property","speedy"]],
+        [0,["if","speedy","==",0],["set","targetrotation"],0],
+        [0,["reverse","targetrotation"]],
+        [0,["divide","targetrotation"],["property","rotfactor"]],
+
+        [0,["set","rot"],["property","targetrotation"]],
+        [0,["subtract","rot"],["property","rotation"]],
+
+        [0,["multiply","customtimertimer"],["property","rotfactor"]],
+        [0,["multiply","rot"],["property","customtimertimer"]],
+
+        [0,["add","rot"],["property","rotation"]],
+        [0,["set","rotation"],["property","rot"]],
+
+        [0,["set","customtimertimer"],0]
+    ]
 }

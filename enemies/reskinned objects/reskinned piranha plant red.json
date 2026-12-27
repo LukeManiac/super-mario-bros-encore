@@ -2,7 +2,7 @@ base=reskinned piranha plant
 {
     "description":"place on pipe - red piranha plant, faster and has narrower range on staying retracted",
     "animationstart":17,
-    "animationspeed":0.03125,
+    "animationspeed":0.015625,
     "pistonspeedx":4,
     "pistonspeedy":4,
     "pistonextendtime":1.5,
