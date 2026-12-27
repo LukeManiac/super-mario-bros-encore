@@ -1,7 +1,6 @@
 base=explosion
 {
 	"hidden":true,
-	"graphiccolor":[0,0,0,0],
 	"spawnsenemy":"explosionstar",
 	"spawnenemydelays":[99e99],
     "spawnenemyoffsety":-2,

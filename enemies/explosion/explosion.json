@@ -1,10 +1,11 @@
 {
-	"quadcount":16,
+	"quadcount":64,
 	"spawnsound":"boom",
 	"animationtriggeronspawn":"shake",
 	"meltsice":true,
 	"dontmirror":true,
 	"dontplaysoundsoffscreen":true,
+	"graphiccolor":[0,0,0,0],
 	"hidden":true,
 
 	"movement":"none",
@@ -20,14 +21,24 @@
 	"spawnpassedparameters":["kills","dontstopmario"],
 	"spawnpassedparametersbeforespawn":true,
 
-	"customtimer":[[0,"spawnenemy"]],
+	"customtimer":[
+		[0,["set","graphiccolor"]],
+		[0,["random","quadbasei"],[1,2,3,4]],
+
+        [0,["set","quadgroup"],["property","quadbase"]],
+		[0,"setframe",["property","quadbasei"]],
+
+        [0,["set","quadgroup"],["property","quad"]],
+		[0,"setframe",1],
+
+		[0,"spawnenemy"]
+	],
 	"dontloopcustomtimer":true,
 
 	"kills":true,
 	"killsenemies":true,
 	"regiontriggerexclude":true,
 	"nocoinblockanimation":true,
-	"nospritesets":true,
 
     "NoHitSound":true,
 	"breaksblocks":true,
@@ -43,12 +54,12 @@
 	"noshotsound":true,
 	
 	"animationtype":"frames",
-	"animationframes":16,
+	"animationframes":64,
 	"animationstart":1,
-	"animationspeed":0.03125,
+	"animationspeed":0.0078125,
 
-	"width":3,
-	"height":3,
+	"width":2.5,
+	"height":2.5,
 	
 	"static":true,
 	"active":true,
@@ -68,10 +79,10 @@
 	"emancipatecheck":true,
 	"autodelete":true,
 	
-	"offsetX":24,
-	"offsetY":-16,
-	"quadcenterX":18,
-	"quadcenterY":18,
+	"offsetX":20,
+	"offsetY":-12,
+	"quadcenterX":16,
+	"quadcenterY":16,
 
     "lifetime":0.5
 }
