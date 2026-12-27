@@ -1,10 +1,8 @@
 base=fire flower
 {
+	"quadcount":16,
     "description":"place anywhere - ice flower",
-	"quadcount":4,
-
-    "animationframes":4,
-    "animationspeed":0.1,
+    "animationframes":16,
 
     "targetsize":7
 }

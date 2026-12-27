@@ -15,6 +15,9 @@
 	"resistseverything":true,
 	"regiontriggerexclude":true,
 	"dontstopmario":true,
+	"hollow":true,
+	"NOEXTERNALHORCOLLISIONS":true,
+	"NOEXTERNALVERCOLLISIONS":true,
 
 	"gravity":0,
 
@@ -331,7 +334,10 @@
 			true,true,true,true,true,
 			true,true,true,true,true]],
 		["autodelete",false],
-		["graphicoffset",0]
+		["graphicoffset",0],
+		["hollow",true],
+		["NOEXTERNALHORCOLLISIONS",true],
+		["NOEXTERNALVERCOLLISIONS",true]
 	],
 	"spawnsetparametersbeforespawn":true,
 

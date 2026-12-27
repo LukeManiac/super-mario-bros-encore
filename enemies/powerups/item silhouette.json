@@ -1,11 +1,12 @@
 {
     "hidden":true,
-    "quadcount":11,
+    "quadcount":44,
     "nospritesets":true,
     "drawback":true,
 	"updatewhensizechange":true,
 
-    "animationspeed":0.2,
+    "animationframes":8,
+    "animationspeed":0.0625,
 
     "width":0,
     "height":0,
@@ -33,12 +34,12 @@
         "super mushroom":[[200,72,8],1],
         "1up mushroom":[[0,144,0],1],
         "fire flower":[[248,152,56],2,true],
-        "ice flower":[[160,136,248],4],
-        "hammer suit":[[0,112,232],5,true],
-        "super carrot":[[248,152,56],7],
-        "superball flower":[[184,184,184],8,true],
-        "blue shell":[[0,112,232],10],
-        "super star":[[255,255,255],11]
+        "ice flower":[[160,136,248],10,true,true],
+        "hammer suit":[[0,112,232],26,true],
+        "super carrot":[[248,152,56],34],
+        "superball flower":[[184,184,184],35,true],
+        "blue shell":[[0,112,232],43],
+        "super star":[[255,255,255],44]
     },
 
     "timer":0,
@@ -73,6 +74,9 @@
         [0,"setframe",3],
         [0,["set","animated"],["property","quad"]],
 
+        [0,"setframe",4],
+        [0,["set","animextended"],["property","quad"]],
+
         [0,["set","quadgroup"],["property","qgs"]],
 
         [0,["set","animationstart"],["property","itemquad"]],
@@ -82,7 +86,7 @@
 
         [0,["if","animated","~=",true],["add","currentcustomtimerstage"],2],
             [0,["set","animationtype"],"frames"],
-            [0,["set","animationframes"],2],
+            [0,["if","animextended","==",true],["multiply","animationframes"],2],
 
         [0,["set","sticktoplayer"],["property","playernumber"]],
         [0,["set","customtimertimer"],0],

@@ -1,14 +1,12 @@
 base=powerup
 {
-	"description":"place anywhere - fire flower",
 	"hidden":false,
-	"quadcount":2,
+	"quadcount":8,
+	"description":"place anywhere - fire flower",
+	"targetsize":3,
 
 	"animationtype":"frames",
+	"animationframes":8,
 	"animationstart":1,
-	"animationframes":2,
-	"animationspeed":0.2,
-
-	"targetsize":3,
-	"stretchspeed":5
+	"animationspeed":0.0625
 }

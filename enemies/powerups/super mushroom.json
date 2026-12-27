@@ -1,7 +1,7 @@
 base=powerup
 {
-	"description":"place anywhere - super mushroom",
     "hidden":false,
+	"description":"place anywhere - super mushroom",
 	"powerupmovement":"truffleshuffle",
 	"targetsize":true,
 	"stretchspeed":10
