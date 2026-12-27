@@ -1,0 +1,2 @@
+coin=true
+delay=31.25

@@ -1,8 +1,13 @@
 {
-	"quadcount":1,
+	"quadcount":16,
 	"nospritesets":true,
 	"drawback":true,
 	"hidden":true,
+
+	"animationtype":"frames",
+	"animationframes":16,
+	"animationstart":1,
+	"animationspeed":0.03125,
 
 	"width":1,
 	"height":1,
@@ -15,6 +20,7 @@
 
 	"transformsinto":"skull flag",
 	"transformtrigger":"animation",
+	"transformpassedparameters":["animationtimer","quad","quadi"],
 	"transformsetparameters":[
 		["movement","path"],
 		["movementpath",[[0,8]]],
@@ -63,7 +69,7 @@
 	"dontloopcustomtimer":true,
 
 	"offsetX":8,
-	"offsetY":0,
+	"offsetY":2,
 	"quadcenterX":8,
 	"quadcenterY":8
 }

@@ -1,5 +1,5 @@
 {
-	"quadcount":5,
+	"quadcount":17,
 	"spawnonload":true,
 	"doesntunrotate":true,
 	"description":"place anywhere - ! switch, right-click to set properties",
@@ -13,9 +13,9 @@
 	"jumpforce":10,
 
     "animationtype":"frames",
-    "animationframes":4,
+    "animationframes":16,
     "animationstart":1,
-    "animationspeed":0.1,
+    "animationspeed":0.0625,
 
 	"solidkill":true,
 	
@@ -100,9 +100,9 @@
 				true,true,true,true,true,
 				true,true,true,true,true],
         "animationframes":1,
-        "animationstart":5,
-        "animationtimer":0.1,
-        "quadi":5
+        "animationstart":17,
+        "animationtimer":0.0625,
+        "quadi":17
     },
 
     "hit":false,

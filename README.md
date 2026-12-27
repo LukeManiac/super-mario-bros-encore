@@ -181,6 +181,7 @@ Major thanks go to:
 - **Lood** – majority of the graphics
 - **WilliamFrog**, **Britdan**, **Oewertom**, **Skysometric** and others for key custom systems
 - **Nintendo** – original sound effects (primarily from Super Mario Bros. Deluxe)
+- **Claude** – helped with animation fluency
 - Everyone who contributed sprites, animations or code
 
 ---

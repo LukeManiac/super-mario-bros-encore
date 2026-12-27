@@ -1,11 +1,11 @@
 base=plant
 {
     "description":"place on pipe - piranha plant",
-    "quadcount":9,
+    "quadcount":48,
     "hidden":false,
     "nospritesets":true,
-    "animationframes":3,
-    "animationspeed":0.1,
+    "animationframes":16,
+    "animationspeed":0.0625,
     "offsetX":8,
     "offsetY":1,
     "quadcenterX":8,
