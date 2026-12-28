@@ -1,13 +1,12 @@
 {
-	"quadcount":16,
-	"nospritesets":true,
-	"drawback":true,
 	"hidden":true,
+	"quadcount":64,
+	"drawback":true,
 
 	"animationtype":"frames",
-	"animationframes":16,
+	"animationframes":64,
 	"animationstart":1,
-	"animationspeed":0.03125,
+	"animationspeed":0.0078125,
 
 	"width":1,
 	"height":1,
@@ -18,18 +17,28 @@
 	"gravity":0,
 	"resistseverything":true,
 
-	"transformsinto":"skull flag",
+	"transformsinto":"skull flag fall",
 	"transformtrigger":"animation",
-	"transformpassedparameters":["animationtimer","quad","quadi"],
-	"transformsetparameters":[
-		["movement","path"],
-		["movementpath",[[0,8]]],
-		["movementpathspeed",[8.5,0]],
-		["customtimer",false]
-	],
-	"transformsetparametersbeforespawn":true,
+
+	"supersizeproperties":{
+		"transforms":false,
+		"movement":"path",
+		"movementpath":[[0,8]],
+		"movementpathspeed":[8.5,0],
+		"movementpathstep":1,
+		"movementpathbackwards":false
+	},
 
 	"customtimer":[
+		[0,["set","graphiccolor"]],
+		[0,["random","quadbasei"],[1,2,3,4]],
+
+        [0,["set","quadgroup"],["property","quadbase"]],
+		[0,"setframe",["property","quadbasei"]],
+
+        [0,["set","quadgroup"],["property","quad"]],
+		[0,"setframe",1],
+
 		[0,["set","qgs"],["property","quadgroup"]],
 		[0,["set","qs"],["property","quad"]],
 
@@ -61,6 +70,7 @@
 		[0,["concat","transformanimation"]," endy"],
 		[0,["concat","transformanimation"],["property","endy"]],
 
+		[0,["set","transform"],["property","dosupersize"]],
 		[0,["set","transforms"],true],
 
 		[0,["set","quadgroup"],["property","qgs"]],
@@ -70,6 +80,6 @@
 
 	"offsetX":8,
 	"offsetY":2,
-	"quadcenterX":8,
+	"quadcenterX":16,
 	"quadcenterY":8
 }

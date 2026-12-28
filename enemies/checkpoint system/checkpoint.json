@@ -45,7 +45,6 @@
     "spawnenemydelays":[99e99],
 	"spawnenemyoffsety":99e99,
 	"spawnpassedparametersbeforespawn":true,
-	"spawnsetparametersbeforespawn":true,
 
 	"rightclick":[
 		["text","spawn children:"],
@@ -67,6 +66,8 @@
 		[0,["set","globalcollide"],["property","addoutput"]],
 
 		[0,["set","loopline"],["property","currentcustomtimerstage"]],
+
+		[0,["random","quadbasei"],[1,2,3,4]],
 
 		[0,["set","quadgroup"],["property","outtable"]],
 		[0,"setframe",["property","outi"]],
@@ -104,7 +105,7 @@
 				[0,["set","spawnpassedparameters"],["sticktoplayer","drawable","graphiccolor","deletenow"]],
 				[0,"spawnenemy"],
 
-				[0,["set","spawnpassedparameters"],["sticktoplayer","playerobj"]],
+				[0,["set","spawnpassedparameters"],["sticktoplayer","playerobj","quadbasei"]],
 
 				[0,"playsound","checkpoint"],
 				[0,["set","playsound"],["property","spawnenemy"]],
